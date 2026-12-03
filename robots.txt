@@ -1,0 +1,21 @@
+User-agent: *
+Allow: /
+
+# 主力搜索引擎
+User-agent: Baiduspider
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Sogou web spider
+Allow: /
+
+User-agent: 360Spider
+Allow: /
+
+# 站点地图
+Sitemap: https://yifeijichang.com.cn/sitemap.xml

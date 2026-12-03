@@ -1,0 +1,14 @@
+{
+  "name": "一飞机场 - Clash/Shadowrocket 高速机场订阅",
+  "short_name": "一飞机场",
+  "description": "一飞机场官网：全球 70+ 高速节点，Clash / Shadowrocket / v2rayN 一键订阅，4K 秒开。",
+  "lang": "zh-CN",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#06090f",
+  "theme_color": "#06090f",
+  "icons": [
+    { "src": "/assets/img/logo.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
